@@ -36,31 +36,31 @@ export const historicalPerformanceRange = {
 };
 
 export const historicalPerformanceTotals = {
-  "signals": 1839,
-  "trades": 1386,
-  "wins": 1270,
+  "signals": 1846,
+  "trades": 1391,
+  "wins": 1275,
   "losses": 116,
   "breakeven": 0,
-  "notEntered": 455,
-  "netPips": 285692.0,
+  "notEntered": 457,
+  "netPips": 286416.0,
   "profitUsd": 4887458.9,
-  "winRate": 91.63
+  "winRate": 91.66
 };
 
 export const historicalPerformanceYears: HistoricalYearPerformance[] = [
   {
     "year": 2026,
-    "signals": 162,
-    "trades": 108,
-    "wins": 97,
+    "signals": 169,
+    "trades": 113,
+    "wins": 102,
     "losses": 11,
     "breakeven": 0,
-    "notEntered": 56,
-    "netPips": 15778.0,
+    "notEntered": 58,
+    "netPips": 16502.0,
     "profitUsd": 176171.9,
-    "winRate": 89.81,
+    "winRate": 90.27,
     "bestPair": "EUR/USD",
-    "note": "Published performance through November 5, 2026. November includes the October 30 GBP/USD setup closed November 2. October excludes the October 14 USD/CHF trade withdrawn at client request. Cancelled setups are excluded from completed trades and win rate.",
+    "note": "Published performance through November 20, 2026. November includes the October 30 GBP/USD setup closed November 2. October excludes the October 14 USD/CHF trade withdrawn at client request. Cancelled setups are excluded from completed trades and win rate.",
     "months": [
       {
         "month": "January",
@@ -205,15 +205,15 @@ export const historicalPerformanceYears: HistoricalYearPerformance[] = [
       {
         "month": "November",
         "monthKey": "2026-11",
-        "signals": 5,
-        "trades": 4,
-        "wins": 3,
+        "signals": 12,
+        "trades": 9,
+        "wins": 8,
         "losses": 1,
         "breakeven": 0,
-        "notEntered": 1,
-        "netPips": 166.0,
+        "notEntered": 3,
+        "netPips": 890.0,
         "profitUsd": 0.0,
-        "winRate": 75.0,
+        "winRate": 88.89,
         "dataQuality": "verified_signal_lifecycle_month_to_date"
       }
     ]

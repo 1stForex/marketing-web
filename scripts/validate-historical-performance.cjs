@@ -130,9 +130,9 @@ if (!october || october.signals !== 10 || october.trades !== 8 ||
   throw new Error("Verified October 2026 month-to-date performance is missing or incorrect.");
 }
 const november = months.find((month) => month.monthKey === "2026-11");
-if (!november || november.signals !== 5 || november.trades !== 4 ||
-    november.wins !== 3 || november.losses !== 1 || november.notEntered !== 1 ||
-    november.netPips !== 166 || november.winRate !== 75) {
+if (!november || november.signals !== 12 || november.trades !== 9 ||
+    november.wins !== 8 || november.losses !== 1 || november.notEntered !== 3 ||
+    november.netPips !== 890 || november.winRate !== 88.89) {
   throw new Error("Verified November 2026 performance is missing or incorrect.");
 }
-console.log("Historical performance aggregates are valid through November 5, 2026.");
+console.log("Historical performance aggregates are valid through November 20, 2026.");
