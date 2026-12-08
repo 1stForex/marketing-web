@@ -9,7 +9,7 @@
     "start": "next start",
     "lint": "next lint",
     "test:historical": "node scripts/validate-historical-performance.cjs",
-    "test:runtime": "node scripts/validate-runtime.cjs"
+    "test:runtime": "node scripts/validate-runtime.mjs"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
