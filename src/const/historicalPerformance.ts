@@ -31,36 +31,36 @@ export interface HistoricalYearPerformance {
 
 export const historicalPerformanceRange = {
   "startMonth": "2016-01",
-  "endMonth": "2026-11",
-  "label": "2016-November 2026"
+  "endMonth": "2026-12",
+  "label": "2016-December 2026"
 };
 
 export const historicalPerformanceTotals = {
-  "signals": 1846,
-  "trades": 1391,
-  "wins": 1275,
-  "losses": 116,
+  "signals": 1849,
+  "trades": 1393,
+  "wins": 1276,
+  "losses": 117,
   "breakeven": 0,
-  "notEntered": 457,
-  "netPips": 286416.0,
+  "notEntered": 458,
+  "netPips": 286502.0,
   "profitUsd": 4887458.9,
-  "winRate": 91.66
+  "winRate": 91.6
 };
 
 export const historicalPerformanceYears: HistoricalYearPerformance[] = [
   {
     "year": 2026,
-    "signals": 169,
-    "trades": 113,
-    "wins": 102,
-    "losses": 11,
+    "signals": 172,
+    "trades": 115,
+    "wins": 103,
+    "losses": 12,
     "breakeven": 0,
-    "notEntered": 58,
-    "netPips": 16502.0,
+    "notEntered": 59,
+    "netPips": 16588.0,
     "profitUsd": 176171.9,
-    "winRate": 90.27,
+    "winRate": 89.57,
     "bestPair": "EUR/USD",
-    "note": "Published performance through November 20, 2026. November includes the October 30 GBP/USD setup closed November 2. October excludes the October 14 USD/CHF trade withdrawn at client request. Cancelled setups are excluded from completed trades and win rate.",
+    "note": "Published performance through December 8, 2026. November includes the October 30 GBP/USD setup closed November 2 and excludes the November 26 USD/CHF signal confirmed as test/invalid. October excludes the October 14 USD/CHF trade withdrawn at client request. Cancelled setups are excluded from completed trades and win rate.",
     "months": [
       {
         "month": "January",
@@ -205,15 +205,29 @@ export const historicalPerformanceYears: HistoricalYearPerformance[] = [
       {
         "month": "November",
         "monthKey": "2026-11",
-        "signals": 12,
+        "signals": 13,
         "trades": 9,
         "wins": 8,
         "losses": 1,
         "breakeven": 0,
-        "notEntered": 3,
+        "notEntered": 4,
         "netPips": 890.0,
         "profitUsd": 0.0,
         "winRate": 88.89,
+        "dataQuality": "verified_signal_lifecycle"
+      },
+      {
+        "month": "December",
+        "monthKey": "2026-12",
+        "signals": 2,
+        "trades": 2,
+        "wins": 1,
+        "losses": 1,
+        "breakeven": 0,
+        "notEntered": 0,
+        "netPips": 86.0,
+        "profitUsd": 0.0,
+        "winRate": 50.0,
         "dataQuality": "verified_signal_lifecycle_month_to_date"
       }
     ]

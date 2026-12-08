@@ -100,8 +100,8 @@ assertClose(
   "totals.winRate"
 );
 
-if (historicalPerformanceRange.endMonth !== "2026-11") {
-  throw new Error("Historical range must end at 2026-11.");
+if (historicalPerformanceRange.endMonth !== "2026-12") {
+  throw new Error("Historical range must end at 2026-12.");
 }
 
 const july = historicalPerformanceYears
@@ -130,9 +130,15 @@ if (!october || october.signals !== 10 || october.trades !== 8 ||
   throw new Error("Verified October 2026 month-to-date performance is missing or incorrect.");
 }
 const november = months.find((month) => month.monthKey === "2026-11");
-if (!november || november.signals !== 12 || november.trades !== 9 ||
-    november.wins !== 8 || november.losses !== 1 || november.notEntered !== 3 ||
+if (!november || november.signals !== 13 || november.trades !== 9 ||
+    november.wins !== 8 || november.losses !== 1 || november.notEntered !== 4 ||
     november.netPips !== 890 || november.winRate !== 88.89) {
   throw new Error("Verified November 2026 performance is missing or incorrect.");
 }
-console.log("Historical performance aggregates are valid through November 20, 2026.");
+const december = months.find((month) => month.monthKey === "2026-12");
+if (!december || december.signals !== 2 || december.trades !== 2 ||
+    december.wins !== 1 || december.losses !== 1 || december.netPips !== 86 ||
+    december.winRate !== 50) {
+  throw new Error("Verified December 2026 performance is missing or incorrect.");
+}
+console.log("Historical performance aggregates are valid through December 8, 2026.");
